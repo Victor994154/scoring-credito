@@ -1,0 +1,121 @@
+{
+  "datos": {
+    "filas": 1000,
+    "columnas_originales": 20,
+    "faltantes": 0,
+    "tasa_malos_total": 0.3,
+    "train": 700,
+    "test": 300,
+    "tasa_malos_train": 0.3,
+    "tasa_malos_test": 0.3,
+    "variables_excluidas_por_equidad": [
+      "estado_civil_sexo",
+      "trabajador_extranjero"
+    ]
+  },
+  "escala_score": {
+    "score_base": 600,
+    "momios_base": "50:1",
+    "pdo": 20,
+    "factor": 28.8539,
+    "offset": 487.1229
+  },
+  "scorecard": {
+    "variables": [
+      "cuenta_cheques",
+      "historial_crediticio",
+      "ahorros",
+      "plazo_meses",
+      "antiguedad_empleo",
+      "proposito",
+      "otros_planes_pago",
+      "vivienda",
+      "pago_pct_ingreso"
+    ],
+    "num_variables": 9,
+    "train": {
+      "auc": 0.813,
+      "gini": 0.6259,
+      "ks": 0.4891,
+      "brier": 0.1566
+    },
+    "test": {
+      "auc": 0.7788,
+      "gini": 0.5577,
+      "ks": 0.4651,
+      "brier": 0.1659
+    },
+    "cv_train": {
+      "auc_media": 0.756,
+      "auc_desv": 0.017,
+      "gini_media": 0.5121
+    },
+    "eliminacion": [
+      "monto_credito: sale por p-valor 0.521 > 0.1",
+      "propiedad: sale por p-valor 0.225 > 0.1",
+      "edad: sale por p-valor 0.153 > 0.1"
+    ]
+  },
+  "xgboost": {
+    "mejores_parametros": {
+      "max_depth": 4,
+      "min_child_weight": 5,
+      "n_estimators": 150,
+      "reg_lambda": 10
+    },
+    "auc_cv_busqueda": 0.7786,
+    "train": {
+      "auc": 0.9087,
+      "gini": 0.8175,
+      "ks": 0.6707,
+      "brier": 0.1192
+    },
+    "test": {
+      "auc": 0.7825,
+      "gini": 0.5651,
+      "ks": 0.454,
+      "brier": 0.1658
+    },
+    "cv_train": {
+      "auc_media": 0.7786,
+      "auc_desv": 0.0271,
+      "gini_media": 0.5572
+    }
+  },
+  "estabilidad_psi_score_train_vs_test": 0.0146,
+  "corte": {
+    "puntos": 520.0,
+    "criterio": "mínimo costo esperado en train (costo 5 por malo aprobado, 1 por bueno rechazado), aprobando >= 50%",
+    "corte_costo_minimo_sin_piso": {
+      "corte": 533.0,
+      "tasa_aprobacion_train": 0.4014,
+      "tasa_malos_aprobados_train": 0.0534
+    },
+    "scorecard_prueba": {
+      "tasa_aprobacion": 0.5167,
+      "tasa_malos_aprobados": 0.129,
+      "malos_detectados": 0.7778,
+      "buenos_rechazados": 0.3571
+    },
+    "xgboost_mismo_pct_aprobacion": {
+      "tasa_aprobacion": 0.5167,
+      "tasa_malos_aprobados": 0.1355,
+      "malos_detectados": 0.7667,
+      "buenos_rechazados": 0.3619
+    },
+    "aprobar_a_todos": {
+      "tasa_aprobacion": 1.0,
+      "tasa_malos_aprobados": 0.3
+    },
+    "matriz_confusion_scorecard": {
+      "buenos_aprobados": 135,
+      "buenos_rechazados": 75,
+      "malos_aprobados": 20,
+      "malos_rechazados": 70
+    }
+  },
+  "rango_score_prueba": [
+    423.0,
+    634.0
+  ]
+}

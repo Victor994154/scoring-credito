@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+registros/
+tests/
+*.zip
+*.bat
+*.md
+reporte_monitoreo.html
+exportar_modelo.py

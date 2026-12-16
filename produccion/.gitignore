@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+registros/
+reporte_monitoreo.html
+*.zip

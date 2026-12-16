@@ -1,0 +1,38 @@
+variable,indice_bin,bin,woe,tasa_malos_train,puntos
+cuenta_cheques,0,sin cuenta de cheques,1.1761,0.1159,84
+cuenta_cheques,1,saldo >= 200 DM o nómina >= 1 año,0.1136,0.2727,59
+cuenta_cheques,2,saldo 0 a 200 DM,-0.4121,0.3936,48
+cuenta_cheques,3,saldo negativo (< 0 DM),-0.7589,0.4792,40
+historial_crediticio,0,cuenta crítica / créditos en otros bancos,0.6936,0.1756,71
+historial_crediticio,1,créditos actuales al corriente,-0.0798,0.3177,55
+historial_crediticio,2,atrasos en el pasado,-0.1377,0.3284,54
+historial_crediticio,3,todo pagado en este banco | sin créditos / todo pagado,-1.0818,0.5606,36
+ahorros,0,>= 1000 DM,0.9359,0.1351,81
+ahorros,1,sin ahorros / desconocido,0.8477,0.1532,79
+ahorros,2,500 a 1000 DM,0.6855,0.1707,74
+ahorros,3,100 a 500 DM,-0.1013,0.321,54
+ahorros,4,< 100 DM,-0.2964,0.3669,49
+plazo_meses,0,<= 9,0.8264,0.1553,82
+plazo_meses,1,"(9, 15]",0.3423,0.233,67
+plazo_meses,2,"(15, 30]",-0.1845,0.3407,51
+plazo_meses,3,> 30,-0.628,0.4463,38
+antiguedad_empleo,0,4 a 7 años,0.5078,0.2035,69
+antiguedad_empleo,1,>= 7 años,0.1942,0.2609,62
+antiguedad_empleo,2,1 a 4 años,0.0772,0.2846,59
+antiguedad_empleo,3,< 1 año,-0.5745,0.4333,43
+antiguedad_empleo,4,desempleado,-0.6823,0.4595,41
+proposito,0,auto usado | capacitación,0.5381,0.1975,72
+proposito,1,radio/televisión,0.3832,0.2258,68
+proposito,2,electrodomésticos | muebles/equipo,-0.1088,0.3235,54
+proposito,3,otros | auto nuevo | negocio | reparaciones,-0.1955,0.3435,51
+proposito,4,educación,-0.8961,0.5143,32
+otros_planes_pago,0,ninguno,0.1765,0.2647,61
+otros_planes_pago,1,con tiendas,-0.3187,0.3684,50
+otros_planes_pago,2,con otro banco,-0.7432,0.4747,41
+vivienda,0,propia,0.216,0.257,61
+vivienda,1,renta,-0.4679,0.4065,47
+vivienda,2,sin costo,-0.4977,0.4133,47
+pago_pct_ingreso,0,<= 1,0.2836,0.2424,69
+pago_pct_ingreso,1,"(1, 2]",0.2097,0.2575,66
+pago_pct_ingreso,2,"(2, 3]",-0.1019,0.3214,52
+pago_pct_ingreso,3,> 3,-0.1464,0.3323,50

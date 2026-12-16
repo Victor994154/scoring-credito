@@ -1,0 +1,4 @@
+# Lo único que necesita la API en producción (sin pandas ni scikit-learn)
+fastapi==0.168.1
+uvicorn[standard]==0.58.0
+pydantic==2.14.4

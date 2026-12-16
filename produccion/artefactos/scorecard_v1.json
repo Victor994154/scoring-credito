@@ -1,0 +1,446 @@
+{
+  "version": "scorecard-v1",
+  "creado": "2026-12-16T22:43:46+00:00",
+  "fuente": "models/scorecard.joblib (entrenar.py, German Credit UCI)",
+  "escala": {
+    "score_base": 600,
+    "momios_base": 50,
+    "pdo": 20,
+    "factor": 28.85390081777927,
+    "offset": 487.1228762045055
+  },
+  "corte": 520.0,
+  "variables": [
+    {
+      "nombre": "cuenta_cheques",
+      "tipo": "categorica",
+      "grupos": [
+        {
+          "indice": 0,
+          "etiqueta": "sin cuenta de cheques",
+          "woe": 1.1761,
+          "puntos": 84,
+          "tasa_malos_train": 0.1159
+        },
+        {
+          "indice": 1,
+          "etiqueta": "saldo >= 200 DM o nómina >= 1 año",
+          "woe": 0.1136,
+          "puntos": 59,
+          "tasa_malos_train": 0.2727
+        },
+        {
+          "indice": 2,
+          "etiqueta": "saldo 0 a 200 DM",
+          "woe": -0.4121,
+          "puntos": 48,
+          "tasa_malos_train": 0.3936
+        },
+        {
+          "indice": 3,
+          "etiqueta": "saldo negativo (< 0 DM)",
+          "woe": -0.7589,
+          "puntos": 40,
+          "tasa_malos_train": 0.4792
+        }
+      ],
+      "mapa": {
+        "sin cuenta de cheques": 0,
+        "saldo >= 200 DM o nómina >= 1 año": 1,
+        "saldo 0 a 200 DM": 2,
+        "saldo negativo (< 0 DM)": 3
+      },
+      "categorias_validas": [
+        "saldo 0 a 200 DM",
+        "saldo >= 200 DM o nómina >= 1 año",
+        "saldo negativo (< 0 DM)",
+        "sin cuenta de cheques"
+      ]
+    },
+    {
+      "nombre": "historial_crediticio",
+      "tipo": "categorica",
+      "grupos": [
+        {
+          "indice": 0,
+          "etiqueta": "cuenta crítica / créditos en otros bancos",
+          "woe": 0.6936,
+          "puntos": 71,
+          "tasa_malos_train": 0.1756
+        },
+        {
+          "indice": 1,
+          "etiqueta": "créditos actuales al corriente",
+          "woe": -0.0798,
+          "puntos": 55,
+          "tasa_malos_train": 0.3177
+        },
+        {
+          "indice": 2,
+          "etiqueta": "atrasos en el pasado",
+          "woe": -0.1377,
+          "puntos": 54,
+          "tasa_malos_train": 0.3284
+        },
+        {
+          "indice": 3,
+          "etiqueta": "todo pagado en este banco | sin créditos / todo pagado",
+          "woe": -1.0818,
+          "puntos": 36,
+          "tasa_malos_train": 0.5606
+        }
+      ],
+      "mapa": {
+        "cuenta crítica / créditos en otros bancos": 0,
+        "créditos actuales al corriente": 1,
+        "atrasos en el pasado": 2,
+        "todo pagado en este banco": 3,
+        "sin créditos / todo pagado": 3
+      },
+      "categorias_validas": [
+        "atrasos en el pasado",
+        "créditos actuales al corriente",
+        "cuenta crítica / créditos en otros bancos",
+        "sin créditos / todo pagado",
+        "todo pagado en este banco"
+      ]
+    },
+    {
+      "nombre": "ahorros",
+      "tipo": "categorica",
+      "grupos": [
+        {
+          "indice": 0,
+          "etiqueta": ">= 1000 DM",
+          "woe": 0.9359,
+          "puntos": 81,
+          "tasa_malos_train": 0.1351
+        },
+        {
+          "indice": 1,
+          "etiqueta": "sin ahorros / desconocido",
+          "woe": 0.8477,
+          "puntos": 79,
+          "tasa_malos_train": 0.1532
+        },
+        {
+          "indice": 2,
+          "etiqueta": "500 a 1000 DM",
+          "woe": 0.6855,
+          "puntos": 74,
+          "tasa_malos_train": 0.1707
+        },
+        {
+          "indice": 3,
+          "etiqueta": "100 a 500 DM",
+          "woe": -0.1013,
+          "puntos": 54,
+          "tasa_malos_train": 0.321
+        },
+        {
+          "indice": 4,
+          "etiqueta": "< 100 DM",
+          "woe": -0.2964,
+          "puntos": 49,
+          "tasa_malos_train": 0.3669
+        }
+      ],
+      "mapa": {
+        ">= 1000 DM": 0,
+        "sin ahorros / desconocido": 1,
+        "500 a 1000 DM": 2,
+        "100 a 500 DM": 3,
+        "< 100 DM": 4
+      },
+      "categorias_validas": [
+        "100 a 500 DM",
+        "500 a 1000 DM",
+        "< 100 DM",
+        ">= 1000 DM",
+        "sin ahorros / desconocido"
+      ]
+    },
+    {
+      "nombre": "plazo_meses",
+      "tipo": "numerica",
+      "grupos": [
+        {
+          "indice": 0,
+          "etiqueta": "<= 9",
+          "woe": 0.8264,
+          "puntos": 82,
+          "tasa_malos_train": 0.1553
+        },
+        {
+          "indice": 1,
+          "etiqueta": "(9, 15]",
+          "woe": 0.3423,
+          "puntos": 67,
+          "tasa_malos_train": 0.233
+        },
+        {
+          "indice": 2,
+          "etiqueta": "(15, 30]",
+          "woe": -0.1845,
+          "puntos": 51,
+          "tasa_malos_train": 0.3407
+        },
+        {
+          "indice": 3,
+          "etiqueta": "> 30",
+          "woe": -0.628,
+          "puntos": 38,
+          "tasa_malos_train": 0.4463
+        }
+      ],
+      "cortes": [
+        9.0,
+        15.0,
+        30.0
+      ],
+      "min_train": 4,
+      "max_train": 60
+    },
+    {
+      "nombre": "antiguedad_empleo",
+      "tipo": "categorica",
+      "grupos": [
+        {
+          "indice": 0,
+          "etiqueta": "4 a 7 años",
+          "woe": 0.5078,
+          "puntos": 69,
+          "tasa_malos_train": 0.2035
+        },
+        {
+          "indice": 1,
+          "etiqueta": ">= 7 años",
+          "woe": 0.1942,
+          "puntos": 62,
+          "tasa_malos_train": 0.2609
+        },
+        {
+          "indice": 2,
+          "etiqueta": "1 a 4 años",
+          "woe": 0.0772,
+          "puntos": 59,
+          "tasa_malos_train": 0.2846
+        },
+        {
+          "indice": 3,
+          "etiqueta": "< 1 año",
+          "woe": -0.5745,
+          "puntos": 43,
+          "tasa_malos_train": 0.4333
+        },
+        {
+          "indice": 4,
+          "etiqueta": "desempleado",
+          "woe": -0.6823,
+          "puntos": 41,
+          "tasa_malos_train": 0.4595
+        }
+      ],
+      "mapa": {
+        "4 a 7 años": 0,
+        ">= 7 años": 1,
+        "1 a 4 años": 2,
+        "< 1 año": 3,
+        "desempleado": 4
+      },
+      "categorias_validas": [
+        "1 a 4 años",
+        "4 a 7 años",
+        "< 1 año",
+        ">= 7 años",
+        "desempleado"
+      ]
+    },
+    {
+      "nombre": "proposito",
+      "tipo": "categorica",
+      "grupos": [
+        {
+          "indice": 0,
+          "etiqueta": "auto usado | capacitación",
+          "woe": 0.5381,
+          "puntos": 72,
+          "tasa_malos_train": 0.1975
+        },
+        {
+          "indice": 1,
+          "etiqueta": "radio/televisión",
+          "woe": 0.3832,
+          "puntos": 68,
+          "tasa_malos_train": 0.2258
+        },
+        {
+          "indice": 2,
+          "etiqueta": "electrodomésticos | muebles/equipo",
+          "woe": -0.1088,
+          "puntos": 54,
+          "tasa_malos_train": 0.3235
+        },
+        {
+          "indice": 3,
+          "etiqueta": "otros | auto nuevo | negocio | reparaciones",
+          "woe": -0.1955,
+          "puntos": 51,
+          "tasa_malos_train": 0.3435
+        },
+        {
+          "indice": 4,
+          "etiqueta": "educación",
+          "woe": -0.8961,
+          "puntos": 32,
+          "tasa_malos_train": 0.5143
+        }
+      ],
+      "mapa": {
+        "auto usado": 0,
+        "capacitación": 0,
+        "radio/televisión": 1,
+        "electrodomésticos": 2,
+        "muebles/equipo": 2,
+        "otros": 3,
+        "auto nuevo": 3,
+        "negocio": 3,
+        "reparaciones": 3,
+        "educación": 4
+      },
+      "categorias_validas": [
+        "auto nuevo",
+        "auto usado",
+        "capacitación",
+        "educación",
+        "electrodomésticos",
+        "muebles/equipo",
+        "negocio",
+        "otros",
+        "radio/televisión",
+        "reparaciones"
+      ]
+    },
+    {
+      "nombre": "otros_planes_pago",
+      "tipo": "categorica",
+      "grupos": [
+        {
+          "indice": 0,
+          "etiqueta": "ninguno",
+          "woe": 0.1765,
+          "puntos": 61,
+          "tasa_malos_train": 0.2647
+        },
+        {
+          "indice": 1,
+          "etiqueta": "con tiendas",
+          "woe": -0.3187,
+          "puntos": 50,
+          "tasa_malos_train": 0.3684
+        },
+        {
+          "indice": 2,
+          "etiqueta": "con otro banco",
+          "woe": -0.7432,
+          "puntos": 41,
+          "tasa_malos_train": 0.4747
+        }
+      ],
+      "mapa": {
+        "ninguno": 0,
+        "con tiendas": 1,
+        "con otro banco": 2
+      },
+      "categorias_validas": [
+        "con otro banco",
+        "con tiendas",
+        "ninguno"
+      ]
+    },
+    {
+      "nombre": "vivienda",
+      "tipo": "categorica",
+      "grupos": [
+        {
+          "indice": 0,
+          "etiqueta": "propia",
+          "woe": 0.216,
+          "puntos": 61,
+          "tasa_malos_train": 0.257
+        },
+        {
+          "indice": 1,
+          "etiqueta": "renta",
+          "woe": -0.4679,
+          "puntos": 47,
+          "tasa_malos_train": 0.4065
+        },
+        {
+          "indice": 2,
+          "etiqueta": "sin costo",
+          "woe": -0.4977,
+          "puntos": 47,
+          "tasa_malos_train": 0.4133
+        }
+      ],
+      "mapa": {
+        "propia": 0,
+        "renta": 1,
+        "sin costo": 2
+      },
+      "categorias_validas": [
+        "propia",
+        "renta",
+        "sin costo"
+      ]
+    },
+    {
+      "nombre": "pago_pct_ingreso",
+      "tipo": "numerica",
+      "grupos": [
+        {
+          "indice": 0,
+          "etiqueta": "<= 1",
+          "woe": 0.2836,
+          "puntos": 69,
+          "tasa_malos_train": 0.2424
+        },
+        {
+          "indice": 1,
+          "etiqueta": "(1, 2]",
+          "woe": 0.2097,
+          "puntos": 66,
+          "tasa_malos_train": 0.2575
+        },
+        {
+          "indice": 2,
+          "etiqueta": "(2, 3]",
+          "woe": -0.1019,
+          "puntos": 52,
+          "tasa_malos_train": 0.3214
+        },
+        {
+          "indice": 3,
+          "etiqueta": "> 3",
+          "woe": -0.1464,
+          "puntos": 50,
+          "tasa_malos_train": 0.3323
+        }
+      ],
+      "cortes": [
+        1,
+        2,
+        3
+      ],
+      "min_train": 1,
+      "max_train": 4
+    }
+  ],
+  "metricas_prueba": {
+    "auc": 0.7788,
+    "gini": 0.5577,
+    "ks": 0.4651,
+    "brier": 0.1659
+  }
+}

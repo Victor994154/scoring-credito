@@ -1,0 +1,28 @@
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                      y   No. Observations:                  700
+Model:                          Logit   Df Residuals:                      690
+Method:                           MLE   Df Model:                            9
+Date:                Wed, 16 Dec 2026   Pseudo R-squ.:                  0.2284
+Time:                        21:32:23   Log-Likelihood:                -329.92
+converged:                       True   LL-Null:                       -427.61
+Covariance Type:            nonrobust   LLR p-value:                 3.089e-37
+========================================================================================
+                           coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------
+const                   -0.8639      0.099     -8.706      0.000      -1.058      -0.669
+cuenta_cheques          -0.7844      0.130     -6.049      0.000      -1.038      -0.530
+historial_crediticio    -0.6831      0.200     -3.419      0.001      -1.075      -0.292
+ahorros                 -0.8887      0.228     -3.902      0.000      -1.335      -0.442
+plazo_meses             -1.0627      0.220     -4.824      0.000      -1.494      -0.631
+antiguedad_empleo       -0.8292      0.256     -3.237      0.001      -1.331      -0.327
+proposito               -0.9720      0.276     -3.527      0.000      -1.512      -0.432
+otros_planes_pago       -0.7533      0.279     -2.697      0.007      -1.301      -0.206
+vivienda                -0.7053      0.299     -2.355      0.019      -1.292      -0.118
+pago_pct_ingreso        -1.5383      0.544     -2.830      0.005      -2.604      -0.473
+========================================================================================
+
+Eliminación de variables:
+monto_credito: sale por p-valor 0.521 > 0.1
+propiedad: sale por p-valor 0.225 > 0.1
+edad: sale por p-valor 0.153 > 0.1

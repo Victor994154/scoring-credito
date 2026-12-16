@@ -1,0 +1,19 @@
+variable,iv,num_bins,poder
+cuenta_cheques,0.6299955850116545,4,muy fuerte
+historial_crediticio,0.2512526726150372,4,medio
+ahorros,0.2213105675058831,5,medio
+plazo_meses,0.20346072372590657,4,medio
+propiedad,0.1386107580417404,4,medio
+antiguedad_empleo,0.1385327302935344,5,medio
+proposito,0.12888756938921467,5,medio
+otros_planes_pago,0.11757906559613955,3,medio
+vivienda,0.10270559863401599,3,medio
+monto_credito,0.05004924525429465,3,débil
+edad,0.04163608137333944,2,débil
+pago_pct_ingreso,0.032591259641884945,4,débil
+empleo,0.015719319553581034,3,inútil
+telefono,0.002855489187388961,2,inútil
+num_creditos_banco,0.002082804502012758,2,inútil
+anios_residencia,0.0013565728200169952,3,inútil
+dependientes,0.0002380728093942624,2,inútil
+avales,0.0,1,inútil
